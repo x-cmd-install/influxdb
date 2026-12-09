@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v3.11.10` (2026-11-23)
+- **Latest**: `v2.10.3` (2026-12-08)
 - **Last commit**: 2026-10-22
 
 ## Popularity
 
-- **Stars**: 31,855 · **Forks**: 3,775 · **Open issues**: 14,300 · **Contributors**: 536
+- **Stars**: 31,858 · **Forks**: 3,774 · **Open issues**: 14,301 · **Contributors**: 536
 
 ## Totals (cumulative)
 
-- **Releases**: 117 · **Merged PRs**: 11179 · **Open PRs**: 110 · **Closed issues**: 12227 · **Open issues**: 2073 · **Commits**: 49928
+- **Releases**: 118 · **Merged PRs**: 11180 · **Open PRs**: 109 · **Closed issues**: 12228 · **Open issues**: 2073 · **Commits**: 49928
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 3 | 24 | 12 | 5 | 6 | 0 |
-| last60d | 2026-10-09 | 10 | 49 | 17 | 9 | 13 | 2 |
-| 90d | 2026-09-09 | 11 | 83 | 25 | 24 | 20 | 27 |
-| last180d | 2026-06-11 | 17 | 149 | 36 | 43 | 41 | 58 |
-| 360d | 2025-12-13 | 22 | 390 | 48 | 132 | 64 | 168 |
-| last720d | 2024-12-18 | 30 | 1084 | 71 | 521 | 193 | 518 |
+| 30d | 2026-11-09 | 4 | 25 | 11 | 5 | 7 | 0 |
+| last60d | 2026-10-10 | 11 | 49 | 17 | 9 | 14 | 2 |
+| 90d | 2026-09-10 | 11 | 84 | 24 | 24 | 21 | 27 |
+| last180d | 2026-06-12 | 18 | 150 | 34 | 42 | 42 | 58 |
+| 360d | 2025-12-14 | 23 | 391 | 47 | 133 | 64 | 168 |
+| last720d | 2024-12-19 | 31 | 1081 | 70 | 516 | 192 | 514 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for influxdb lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:37:45Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:02:32Z._
