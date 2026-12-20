@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 31,865 · **Forks**: 3,773 · **Open issues**: 14,301 · **Contributors**: 535
+- **Stars**: 31,870 · **Forks**: 3,775 · **Open issues**: 14,301 · **Contributors**: 534
 
 ## Totals (cumulative)
 
-- **Releases**: 118 · **Merged PRs**: 11188 · **Open PRs**: 108 · **Closed issues**: 12227 · **Open issues**: 2074 · **Commits**: 49928
+- **Releases**: 118 · **Merged PRs**: 11188 · **Open PRs**: 111 · **Closed issues**: 12227 · **Open issues**: 2074 · **Commits**: 49928
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 3 | 24 | 10 | 4 | 7 | 0 |
-| last60d | 2026-10-20 | 7 | 49 | 17 | 7 | 15 | 2 |
-| 90d | 2026-09-20 | 11 | 87 | 25 | 13 | 19 | 2 |
-| last180d | 2026-06-22 | 17 | 151 | 33 | 41 | 42 | 49 |
-| 360d | 2025-12-24 | 23 | 393 | 47 | 104 | 66 | 168 |
-| last720d | 2024-12-29 | 31 | 1075 | 70 | 503 | 191 | 502 |
+| 30d | 2026-11-20 | 3 | 22 | 13 | 3 | 7 | 0 |
+| last60d | 2026-10-21 | 7 | 49 | 20 | 7 | 15 | 0 |
+| 90d | 2026-09-21 | 11 | 83 | 28 | 13 | 18 | 2 |
+| last180d | 2026-06-23 | 17 | 150 | 36 | 41 | 42 | 49 |
+| 360d | 2025-12-25 | 23 | 393 | 50 | 104 | 66 | 167 |
+| last720d | 2024-12-30 | 31 | 1074 | 73 | 502 | 191 | 501 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for influxdb lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:42:34Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:33:28Z._
