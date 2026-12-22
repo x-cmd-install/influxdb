@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.10.3` (2026-12-08)
+- **Latest**: `v3.12.4` (2026-12-21)
 - **Last commit**: 2026-10-22
 
 ## Popularity
 
-- **Stars**: 31,873 · **Forks**: 3,775 · **Open issues**: 14,301 · **Contributors**: 534
+- **Stars**: 31,896 · **Forks**: 3,786 · **Open issues**: 14,302 · **Contributors**: 534
 
 ## Totals (cumulative)
 
-- **Releases**: 118 · **Merged PRs**: 11188 · **Open PRs**: 128 · **Closed issues**: 12227 · **Open issues**: 2074 · **Commits**: 49928
+- **Releases**: 120 · **Merged PRs**: 11188 · **Open PRs**: 128 · **Closed issues**: 12227 · **Open issues**: 2075 · **Commits**: 49928
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 3 | 22 | 30 | 3 | 7 | 0 |
-| last60d | 2026-10-22 | 7 | 46 | 37 | 7 | 15 | 0 |
-| 90d | 2026-09-22 | 11 | 81 | 45 | 13 | 17 | 2 |
-| last180d | 2026-06-24 | 17 | 149 | 53 | 40 | 42 | 49 |
-| 360d | 2025-12-26 | 23 | 388 | 67 | 104 | 66 | 167 |
-| last720d | 2024-12-31 | 31 | 1074 | 90 | 502 | 191 | 500 |
+| 30d | 2026-11-22 | 5 | 22 | 30 | 3 | 8 | 0 |
+| last60d | 2026-10-23 | 9 | 46 | 37 | 7 | 16 | 0 |
+| 90d | 2026-09-23 | 13 | 78 | 45 | 13 | 18 | 2 |
+| last180d | 2026-06-25 | 19 | 146 | 53 | 39 | 42 | 49 |
+| 360d | 2025-12-27 | 25 | 388 | 67 | 104 | 67 | 167 |
+| last720d | 2025-01-01 | 33 | 1074 | 90 | 502 | 192 | 500 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for influxdb lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:15:21Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:30:37Z._
