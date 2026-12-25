@@ -1,4 +1,20 @@
 - repo: alt_p11
+  srcname: influxdb
+  binnames:
+    - influxdb
+    - influxdb-debuginfo
+  visiblename: influxdb
+  version: 1.8.10
+  origversion: 1.8.10-alt1.1
+  status: outdated
+  summary: Distributed time-series database
+  maintainers:
+    - iv@altlinux.org
+  licenses:
+    - MIT
+  categories:
+    - Development/Other
+- repo: alt_p11
   srcname: influxdb3
   binnames:
     - influxdb3
@@ -26,22 +42,6 @@
   summary: Distributed time-series database
   maintainers:
     - shaba@altlinux.org
-  licenses:
-    - MIT
-  categories:
-    - Development/Other
-- repo: alt_p11
-  srcname: influxdb
-  binnames:
-    - influxdb
-    - influxdb-debuginfo
-  visiblename: influxdb
-  version: 1.8.10
-  origversion: 1.8.10-alt1.1
-  status: outdated
-  summary: Distributed time-series database
-  maintainers:
-    - iv@altlinux.org
   licenses:
     - MIT
   categories:
@@ -101,15 +101,14 @@
   srcname: influxdb3
   binname: influxdb3
   visiblename: influxdb3
-  version: 3.12.3
-  origversion: 3.12.3-1
+  version: 3.12.4
+  origversion: 3.12.4-1
   status: newest
   summary: Scalable datastore for metrics, events, and real-time analytics
   maintainers:
     - crabvk@aur
   licenses:
-    - Apache-2.0
-    - MIT
+    - MIT OR Apache-2.0
 - repo: chocolatey
   binname: influxdb
   visiblename: InfluxDB
@@ -235,7 +234,7 @@
 - repo: homebrew
   srcname: influxdb
   visiblename: influxdb
-  version: 3.12.3
+  version: 3.12.4
   origversion: null
   status: newest
   summary: Time series, events, and metrics database
@@ -260,6 +259,52 @@
   origversion: null
   status: legacy
   summary: Time series, events, and metrics database
+- repo: nix_stable_24_05
+  srcname: influxdb
+  visiblename: influxdb
+  version: 1.10.5
+  origversion: null
+  status: outdated
+  summary: An open-source distributed time series database
+  maintainers:
+    - jaka@x-truder.net
+    - zimbatm@zimbatm.com
+  licenses:
+    - MIT
+- repo: nix_stable_24_05
+  srcname: influxdb2-server
+  visiblename: influxdb
+  version: 2.7.1
+  origversion: null
+  status: outdated
+  summary: An open-source distributed time series database
+  maintainers:
+    - ab@fmap.me
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
+  srcname: influxdb
+  visiblename: influxdb
+  version: 1.10.7
+  origversion: null
+  status: outdated
+  summary: Open-source distributed time series database
+  maintainers:
+    - jaka@x-truder.net
+    - zimbatm@zimbatm.com
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
+  srcname: influxdb2-server
+  visiblename: influxdb
+  version: 2.7.6
+  origversion: null
+  status: outdated
+  summary: Open-source distributed time series database
+  maintainers:
+    - ab@fmap.me
+  licenses:
+    - MIT
 - repo: liguros_stable
   srcname: dev-db/influxdb
   visiblename: dev-db/influxdb
@@ -279,18 +324,6 @@
     - MPL-2.0
   categories:
     - dev-db
-- repo: nix_stable_25_05
-  srcname: influxdb
-  visiblename: influxdb
-  version: 1.10.7
-  origversion: null
-  status: outdated
-  summary: Open-source distributed time series database
-  maintainers:
-    - jaka@x-truder.net
-    - zimbatm@zimbatm.com
-  licenses:
-    - MIT
 - repo: liguros_stable
   srcname: dev-db/influxdb
   visiblename: dev-db/influxdb
@@ -433,30 +466,7 @@
   summary: Scalable datastore for metrics, events, and real-time analytics
   licenses:
     - MIT
-- repo: nix_stable_24_05
-  srcname: influxdb
-  visiblename: influxdb
-  version: 1.10.5
-  origversion: null
-  status: outdated
-  summary: An open-source distributed time series database
-  maintainers:
-    - jaka@x-truder.net
-    - zimbatm@zimbatm.com
-  licenses:
-    - MIT
-- repo: nix_stable_24_05
-  srcname: influxdb2-server
-  visiblename: influxdb
-  version: 2.7.1
-  origversion: null
-  status: outdated
-  summary: An open-source distributed time series database
-  maintainers:
-    - ab@fmap.me
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
+- repo: nix_stable_25_05
   srcname: influxdb
   visiblename: influxdb
   version: 1.10.7
@@ -466,17 +476,6 @@
   maintainers:
     - jaka@x-truder.net
     - zimbatm@zimbatm.com
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: influxdb2-server
-  visiblename: influxdb
-  version: 2.7.6
-  origversion: null
-  status: outdated
-  summary: Open-source distributed time series database
-  maintainers:
-    - ab@fmap.me
   licenses:
     - MIT
 - repo: nix_stable_25_05
@@ -777,7 +776,7 @@
   subrepo: main
   binname: influxdb
   visiblename: influxdb
-  version: 3.12.3
+  version: 3.12.4
   origversion: null
   status: newest
   licenses:
@@ -810,6 +809,43 @@
   summary: An open source time series database with no external dependencies
   maintainers:
     - termux@github
+- repo: vaur
+  srcname: influxdb1
+  binname: influxdb1
+  visiblename: influxdb1
+  version: 1.12.1
+  origversion: 1.12.1-1
+  status: outdated
+  summary: Influx 1.x branch for everyone who is too lazy to upgrade
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: influxdb2-bin
+  binname: influxdb2-bin
+  visiblename: influxdb2-bin
+  version: 2.6.1
+  origversion: 2.6.1-1
+  status: outdated
+  summary: Scalable datastore for metrics, events, and real-time analytics; Binary release;
+  maintainers:
+    - probackup-nl@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: influxdb3
+  binname: influxdb3
+  visiblename: influxdb3
+  version: 3.12.3
+  origversion: 3.12.3-1
+  status: outdated
+  summary: Scalable datastore for metrics, events, and real-time analytics
+  maintainers:
+    - crabvk@aur
+  licenses:
+    - Apache-2.0
+    - MIT
 - repo: void_x86_64
   subrepo: x86_64
   srcname: influxdb
@@ -823,34 +859,6 @@
     - orphan@voidlinux.org
   licenses:
     - MIT
-- repo: wikidata
-  srcname: Q28127110
-  visiblename: InfluxDB
-  version: 3.12.2
-  origversion: null
-  status: outdated
-  summary: open source software, a time series db platform
-  licenses:
-    - Apache License 2.0
-    - MIT License
-- repo: raspbian_testing
-  subrepo: main
-  srcname: influxdb
-  binnames:
-    - golang-github-influxdb-influxdb-dev
-    - influxdb
-    - influxdb-client
-  visiblename: influxdb
-  version: 1.6.7~rc0
-  origversion: 1.6.7~rc0-2
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - aviau@debian.org
-    - tpot@hpe.com
-  categories:
-    - misc
-  vulnerable: true
 - repo: debian_11
   subrepo: bullseye/main
   srcname: influxdb
@@ -1116,6 +1124,24 @@
   categories:
     - misc
   vulnerable: true
+- repo: raspbian_testing
+  subrepo: main
+  srcname: influxdb
+  binnames:
+    - golang-github-influxdb-influxdb-dev
+    - influxdb
+    - influxdb-client
+  visiblename: influxdb
+  version: 1.6.7~rc0
+  origversion: 1.6.7~rc0-2
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - aviau@debian.org
+    - tpot@hpe.com
+  categories:
+    - misc
+  vulnerable: true
 - repo: slackbuilds
   srcname: system/influxdb
   visiblename: system/influxdb
@@ -1256,24 +1282,6 @@
     - universe/misc
   vulnerable: true
 - repo: ubuntu_24_04
-  subrepo: noble/universe
-  srcname: influxdb
-  binnames:
-    - golang-github-influxdb-influxdb-dev
-    - influxdb
-    - influxdb-client
-  visiblename: influxdb
-  version: 1.6.7~rc0
-  origversion: 1.6.7~rc0-2build1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - aviau@debian.org
-    - tpot@hpe.com
-  categories:
-    - universe/misc
-  vulnerable: true
-- repo: ubuntu_24_04
   subrepo: noble-updates/universe
   srcname: influxdb
   binnames:
@@ -1286,6 +1294,24 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
+    - aviau@debian.org
+    - tpot@hpe.com
+  categories:
+    - universe/misc
+  vulnerable: true
+- repo: ubuntu_24_04
+  subrepo: noble/universe
+  srcname: influxdb
+  binnames:
+    - golang-github-influxdb-influxdb-dev
+    - influxdb
+    - influxdb-client
+  visiblename: influxdb
+  version: 1.6.7~rc0
+  origversion: 1.6.7~rc0-2build1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
     - aviau@debian.org
     - tpot@hpe.com
   categories:
