@@ -47,22 +47,38 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 31,905 · **Forks**: 3,778 · **Open issues**: 14,302 · **Contributors**: 534
+- **Stars**: 31,909 · **Forks**: 3,778 · **Open issues**: 14,303 · **Contributors**: 534
 
 ## Totals (cumulative)
 
-- **Releases**: 120 · **Merged PRs**: 11188 · **Open PRs**: 128 · **Closed issues**: 12227 · **Open issues**: 2075 · **Commits**: 49928
+- **Releases**: 120 · **Merged PRs**: 11188 · **Open PRs**: 128 · **Closed issues**: 12227 · **Open issues**: 2076 · **Commits**: 49928
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 3 | 20 | 30 | 2 | 7 | 0 |
-| last60d | 2026-10-25 | 9 | 46 | 37 | 7 | 16 | 0 |
-| 90d | 2026-09-25 | 13 | 71 | 45 | 12 | 18 | 2 |
-| last180d | 2026-06-27 | 19 | 146 | 53 | 39 | 42 | 49 |
-| 360d | 2025-12-29 | 25 | 387 | 67 | 103 | 67 | 167 |
-| last720d | 2025-01-03 | 33 | 1067 | 90 | 496 | 192 | 496 |
+| 30d | 2026-11-25 | 3 | 19 | 30 | 2 | 8 | 0 |
+| last60d | 2026-10-26 | 9 | 45 | 37 | 6 | 17 | 0 |
+| 90d | 2026-09-26 | 13 | 71 | 45 | 12 | 19 | 2 |
+| last180d | 2026-06-28 | 19 | 146 | 53 | 39 | 43 | 49 |
+| 360d | 2025-12-30 | 25 | 387 | 67 | 103 | 68 | 167 |
+| last720d | 2025-01-04 | 33 | 1065 | 90 | 492 | 193 | 494 |
+
+## Distribution status
+
+Reported by **100** distros on [repology.org](https://repology.org/project/influxdb). **3** are ✅ on the latest upstream release, **89** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.6.7~rc0` | ⚠️ outdated |
+| Debian 13 | `1.6.7~rc0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.6.7~rc0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.6.7~rc0` | ⚠️ outdated |
+| Arch | `2.9.1` | ⚠️ outdated |
+| Homebrew | `3.12.4` | ✅ latest |
+| Nix unstable | `1.13.2` | 🪦 legacy |
+| Void | `1.8.3` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.11.8` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +89,4 @@ Install metadata for influxdb lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:55:07Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:48:48Z._
