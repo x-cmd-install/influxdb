@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 31,909 · **Forks**: 3,778 · **Open issues**: 14,303 · **Contributors**: 534
+- **Stars**: 31,912 · **Forks**: 3,778 · **Open issues**: 14,303 · **Contributors**: 534
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 3 | 19 | 30 | 2 | 8 | 0 |
-| last60d | 2026-10-26 | 9 | 45 | 37 | 6 | 17 | 0 |
-| 90d | 2026-09-26 | 13 | 71 | 45 | 12 | 19 | 2 |
-| last180d | 2026-06-28 | 19 | 146 | 53 | 39 | 43 | 49 |
-| 360d | 2025-12-30 | 25 | 387 | 67 | 103 | 68 | 167 |
-| last720d | 2025-01-04 | 33 | 1065 | 90 | 492 | 193 | 494 |
+| 30d | 2026-11-26 | 3 | 19 | 29 | 1 | 7 | 0 |
+| last60d | 2026-10-27 | 9 | 44 | 37 | 6 | 16 | 0 |
+| 90d | 2026-09-27 | 13 | 71 | 45 | 12 | 19 | 2 |
+| last180d | 2026-06-29 | 19 | 145 | 53 | 38 | 43 | 49 |
+| 360d | 2025-12-31 | 25 | 385 | 67 | 103 | 68 | 167 |
+| last720d | 2025-01-05 | 33 | 1065 | 90 | 492 | 193 | 493 |
 
 ## Distribution status
 
@@ -75,7 +75,7 @@ Reported by **100** distros on [repology.org](https://repology.org/project/influ
 | Ubuntu 26.04 LTS | `1.6.7~rc0` | ⚠️ outdated |
 | Ubuntu 24.04 LTS | `1.6.7~rc0` | ⚠️ outdated |
 | Arch | `2.9.1` | ⚠️ outdated |
-| Homebrew | `3.12.4` | ✅ latest |
+| Homebrew | `1.13.2` | 🪦 legacy |
 | Nix unstable | `1.13.2` | 🪦 legacy |
 | Void | `1.8.3` | ⚠️ outdated |
 | openSUSE Tumbleweed | `1.11.8` | ⚠️ outdated |
@@ -89,4 +89,4 @@ Install metadata for influxdb lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:48:48Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:30:19Z._
