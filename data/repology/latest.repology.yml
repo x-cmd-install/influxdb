@@ -1,3 +1,29 @@
+- repo: homebrew
+  srcname: influxdb@1
+  visiblename: influxdb@1
+  version: 1.13.2
+  origversion: null
+  status: legacy
+  summary: Time series, events, and metrics database
+- repo: homebrew
+  srcname: influxdb
+  visiblename: influxdb
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Time series, events, and metrics database
+- repo: nix_stable_25_05
+  srcname: influxdb
+  visiblename: influxdb
+  version: 1.10.7
+  origversion: null
+  status: outdated
+  summary: Open-source distributed time series database
+  maintainers:
+    - jaka@x-truder.net
+    - zimbatm@zimbatm.com
+  licenses:
+    - MIT
 - repo: alt_p11
   srcname: influxdb
   binnames:
@@ -150,6 +176,29 @@
   summary: Scalable datastore for metrics, events, and real-time analytics
   maintainers:
     - tbier@posteo.de
+- repo: nix_stable_25_05
+  srcname: influxdb2-server
+  visiblename: influxdb
+  version: 2.7.6
+  origversion: null
+  status: outdated
+  summary: Open-source distributed time series database
+  maintainers:
+    - ab@fmap.me
+  licenses:
+    - MIT
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: influxdb
+  visiblename: influxdb
+  version: 1.11.1
+  origversion: 1.11.1-bp156.1.39
+  status: outdated
+  summary: Scalable datastore for metrics, events, and real-time analytics
+  licenses:
+    - MIT
+  categories:
+    - Productivity/Databases/Servers
 - repo: exherbo
   subrepo: net
   srcname: dev-db/influxdb
@@ -239,72 +288,12 @@
   status: newest
   summary: Time series, events, and metrics database
 - repo: homebrew
-  srcname: influxdb
-  visiblename: influxdb
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Time series, events, and metrics database
-- repo: homebrew
-  srcname: influxdb@1
-  visiblename: influxdb@1
-  version: 1.13.2
-  origversion: null
-  status: legacy
-  summary: Time series, events, and metrics database
-- repo: homebrew
   srcname: influxdb@2
   visiblename: influxdb@2
   version: 2.10.3
   origversion: null
   status: legacy
   summary: Time series, events, and metrics database
-- repo: nix_stable_24_05
-  srcname: influxdb
-  visiblename: influxdb
-  version: 1.10.5
-  origversion: null
-  status: outdated
-  summary: An open-source distributed time series database
-  maintainers:
-    - jaka@x-truder.net
-    - zimbatm@zimbatm.com
-  licenses:
-    - MIT
-- repo: nix_stable_24_05
-  srcname: influxdb2-server
-  visiblename: influxdb
-  version: 2.7.1
-  origversion: null
-  status: outdated
-  summary: An open-source distributed time series database
-  maintainers:
-    - ab@fmap.me
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: influxdb
-  visiblename: influxdb
-  version: 1.10.7
-  origversion: null
-  status: outdated
-  summary: Open-source distributed time series database
-  maintainers:
-    - jaka@x-truder.net
-    - zimbatm@zimbatm.com
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: influxdb2-server
-  visiblename: influxdb
-  version: 2.7.6
-  origversion: null
-  status: outdated
-  summary: Open-source distributed time series database
-  maintainers:
-    - ab@fmap.me
-  licenses:
-    - MIT
 - repo: liguros_stable
   srcname: dev-db/influxdb
   visiblename: dev-db/influxdb
@@ -466,7 +455,30 @@
   summary: Scalable datastore for metrics, events, and real-time analytics
   licenses:
     - MIT
-- repo: nix_stable_25_05
+- repo: nix_stable_24_05
+  srcname: influxdb
+  visiblename: influxdb
+  version: 1.10.5
+  origversion: null
+  status: outdated
+  summary: An open-source distributed time series database
+  maintainers:
+    - jaka@x-truder.net
+    - zimbatm@zimbatm.com
+  licenses:
+    - MIT
+- repo: nix_stable_24_05
+  srcname: influxdb2-server
+  visiblename: influxdb
+  version: 2.7.1
+  origversion: null
+  status: outdated
+  summary: An open-source distributed time series database
+  maintainers:
+    - ab@fmap.me
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
   srcname: influxdb
   visiblename: influxdb
   version: 1.10.7
@@ -478,7 +490,7 @@
     - zimbatm@zimbatm.com
   licenses:
     - MIT
-- repo: nix_stable_25_05
+- repo: nix_stable_24_11
   srcname: influxdb2-server
   visiblename: influxdb
   version: 2.7.6
@@ -674,18 +686,6 @@
     - MIT
   categories:
     - Productivity/Databases/Servers
-- repo: opensuse_leap_15_6
-  subrepo: main/oss
-  srcname: influxdb
-  visiblename: influxdb
-  version: 1.11.1
-  origversion: 1.11.1-bp156.1.39
-  status: outdated
-  summary: Scalable datastore for metrics, events, and real-time analytics
-  licenses:
-    - MIT
-  categories:
-    - Productivity/Databases/Servers
 - repo: opensuse_tumbleweed
   subrepo: src-oss
   srcname: influxdb
@@ -859,6 +859,42 @@
     - orphan@voidlinux.org
   licenses:
     - MIT
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: influxdb
+  binnames:
+    - golang-github-influxdb-influxdb-dev
+    - influxdb
+    - influxdb-client
+  visiblename: influxdb
+  version: 1.6.7~rc0
+  origversion: 1.6.7~rc0-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - aviau@debian.org
+    - tpot@hpe.com
+  categories:
+    - misc
+  vulnerable: true
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: influxdb
+  binnames:
+    - golang-github-influxdb-influxdb-dev
+    - influxdb
+    - influxdb-client
+  visiblename: influxdb
+  version: 1.6.7~rc0
+  origversion: 1.6.7~rc0-2
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - aviau@debian.org
+    - tpot@hpe.com
+  categories:
+    - misc
+  vulnerable: true
 - repo: debian_11
   subrepo: bullseye/main
   srcname: influxdb
@@ -967,8 +1003,21 @@
   categories:
     - misc
   vulnerable: true
-- repo: devuan_unstable
-  subrepo: unstable/main
+- repo: nix_stable_24_11
+  srcname: influxdb3
+  visiblename: influxdb3
+  version: 0-unstable-2025-02-17
+  origversion: null
+  status: outdated
+  summary: Scalable datastore for metrics, events, and real-time analytics
+  maintainers:
+    - oddlama@oddlama.org
+  licenses:
+    - Apache-2.0
+    - MIT
+  vulnerable: true
+- repo: pureos_landing
+  subrepo: landing/main
   srcname: influxdb
   binnames:
     - golang-github-influxdb-influxdb-dev
@@ -983,20 +1032,7 @@
     - aviau@debian.org
     - tpot@hpe.com
   categories:
-    - misc
-  vulnerable: true
-- repo: nix_stable_24_11
-  srcname: influxdb3
-  visiblename: influxdb3
-  version: 0-unstable-2025-02-17
-  origversion: null
-  status: outdated
-  summary: Scalable datastore for metrics, events, and real-time analytics
-  maintainers:
-    - oddlama@oddlama.org
-  licenses:
-    - Apache-2.0
-    - MIT
+    - database
   vulnerable: true
 - repo: pardus_21
   subrepo: main
@@ -1069,42 +1105,6 @@
     - tpot@hpe.com
   categories:
     - database
-  vulnerable: true
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: influxdb
-  binnames:
-    - golang-github-influxdb-influxdb-dev
-    - influxdb
-    - influxdb-client
-  visiblename: influxdb
-  version: 1.6.7~rc0
-  origversion: 1.6.7~rc0-2
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - aviau@debian.org
-    - tpot@hpe.com
-  categories:
-    - database
-  vulnerable: true
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: influxdb
-  binnames:
-    - golang-github-influxdb-influxdb-dev
-    - influxdb
-    - influxdb-client
-  visiblename: influxdb
-  version: 1.6.7~rc0
-  origversion: 1.6.7~rc0-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - aviau@debian.org
-    - tpot@hpe.com
-  categories:
-    - misc
   vulnerable: true
 - repo: raspbian_stable
   subrepo: main
@@ -1282,24 +1282,6 @@
     - universe/misc
   vulnerable: true
 - repo: ubuntu_24_04
-  subrepo: noble-updates/universe
-  srcname: influxdb
-  binnames:
-    - golang-github-influxdb-influxdb-dev
-    - influxdb
-    - influxdb-client
-  visiblename: influxdb
-  version: 1.6.7~rc0
-  origversion: 1.6.7~rc0-2ubuntu0.24.04.3
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - aviau@debian.org
-    - tpot@hpe.com
-  categories:
-    - universe/misc
-  vulnerable: true
-- repo: ubuntu_24_04
   subrepo: noble/universe
   srcname: influxdb
   binnames:
@@ -1312,6 +1294,24 @@
   status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
+    - aviau@debian.org
+    - tpot@hpe.com
+  categories:
+    - universe/misc
+  vulnerable: true
+- repo: ubuntu_24_04
+  subrepo: noble-updates/universe
+  srcname: influxdb
+  binnames:
+    - golang-github-influxdb-influxdb-dev
+    - influxdb
+    - influxdb-client
+  visiblename: influxdb
+  version: 1.6.7~rc0
+  origversion: 1.6.7~rc0-2ubuntu0.24.04.3
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
     - aviau@debian.org
     - tpot@hpe.com
   categories:

@@ -7,7 +7,7 @@ about:
   latestVersion: "v3.12.4"
   latestRelease: "v3.12.4"
   latestPrerelease: "v1.8.5rc1"
-  collectedAt: 2026-12-25T06:48:18Z
+  collectedAt: 2026-12-26T06:29:43Z
 timeline:
   created: 2013-09-26
   lastCommit: 2026-10-22
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-12-21
   lastPrerelease: 2021-03-25
 popularity:
-  star: 31909
+  star: 31912
   watcher: 743
   fork: 3778
   release: 120
@@ -31,23 +31,23 @@ language:
 totalBytes: 14905253
 recent:
   last30d:
-    since: 2026-11-25
+    since: 2026-11-26
     release: 3
     mergedPR: 19
-    openPR: 30
-    closedIssue: 2
-    openIssue: 8
+    openPR: 29
+    closedIssue: 1
+    openIssue: 7
     commit: 0
   last60d:
-    since: 2026-10-26
+    since: 2026-10-27
     release: 9
-    mergedPR: 45
+    mergedPR: 44
     openPR: 37
     closedIssue: 6
-    openIssue: 17
+    openIssue: 16
     commit: 0
   last90d:
-    since: 2026-09-26
+    since: 2026-09-27
     release: 13
     mergedPR: 71
     openPR: 45
@@ -55,29 +55,29 @@ recent:
     openIssue: 19
     commit: 2
   last180d:
-    since: 2026-06-28
+    since: 2026-06-29
     release: 19
-    mergedPR: 146
+    mergedPR: 145
     openPR: 53
-    closedIssue: 39
+    closedIssue: 38
     openIssue: 43
     commit: 49
   last360d:
-    since: 2025-12-30
+    since: 2025-12-31
     release: 25
-    mergedPR: 387
+    mergedPR: 385
     openPR: 67
     closedIssue: 103
     openIssue: 68
     commit: 167
   last720d:
-    since: 2025-01-04
+    since: 2025-01-05
     release: 33
     mergedPR: 1065
     openPR: 90
     closedIssue: 492
     openIssue: 193
-    commit: 494
+    commit: 493
 total:
   release: 120
   mergedPR: 11188
@@ -87,7 +87,7 @@ total:
   commit: 49928
 ---
 path: /home/runner/.x-repo/github.com/influxdata/influxdb
-collectedAt: 2026-12-25T06:48:44Z
+collectedAt: 2026-12-26T06:30:13Z
 loc:
   Rust:
     code: 316902
