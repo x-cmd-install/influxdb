@@ -7,7 +7,7 @@ about:
   latestVersion: "v3.12.4"
   latestRelease: "v3.12.4"
   latestPrerelease: "v1.8.5rc1"
-  collectedAt: 2027-01-01T07:30:32Z
+  collectedAt: 2027-01-02T07:10:32Z
 timeline:
   created: 2013-09-26
   lastCommit: 2026-10-22
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-12-21
   lastPrerelease: 2021-03-25
 popularity:
-  star: 31928
+  star: 31931
   watcher: 735
-  fork: 3779
+  fork: 3781
   release: 120
   contributor: 535
-  pullRequest: 12987
+  pullRequest: 12989
   issue: 14307
 language:
   Rust: 14371105
@@ -31,31 +31,31 @@ language:
 totalBytes: 14905253
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 3
-    mergedPR: 16
-    openPR: 29
+    mergedPR: 13
+    openPR: 30
     closedIssue: 1
     openIssue: 9
     commit: 0
   last60d:
-    since: 2026-11-02
-    release: 8
+    since: 2026-11-03
+    release: 6
     mergedPR: 36
-    openPR: 38
+    openPR: 39
     closedIssue: 6
     openIssue: 16
     commit: 0
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 13
     mergedPR: 64
-    openPR: 47
+    openPR: 45
     closedIssue: 11
-    openIssue: 23
+    openIssue: 22
     commit: 2
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 19
     mergedPR: 141
     openPR: 53
@@ -63,21 +63,21 @@ recent:
     openIssue: 46
     commit: 49
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 25
-    mergedPR: 371
+    mergedPR: 366
     openPR: 69
-    closedIssue: 98
+    closedIssue: 97
     openIssue: 71
     commit: 160
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 33
-    mergedPR: 1038
-    openPR: 89
-    closedIssue: 472
-    openIssue: 194
-    commit: 471
+    mergedPR: 1029
+    openPR: 88
+    closedIssue: 468
+    openIssue: 193
+    commit: 464
 total:
   release: 120
   mergedPR: 11188
@@ -87,7 +87,7 @@ total:
   commit: 49928
 ---
 path: /home/runner/.x-repo/github.com/influxdata/influxdb
-collectedAt: 2027-01-01T07:31:15Z
+collectedAt: 2027-01-02T07:10:57Z
 loc:
   Rust:
     code: 316902
